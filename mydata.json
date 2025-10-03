@@ -1,0 +1,203 @@
+[
+  {
+    "id": "1",
+    "category": "personal_info",
+    "questions": [
+      "Who is Ikram?",
+      "Tell me about Ikram",
+      "Introduce Ikram",
+      "Where is Ikram from?",
+      "Can you give me a short bio of Ikram?",
+      "Give me a quick introduction to Ikram",
+      "What should I know about Ikram?",
+      "Ikram's background?",
+      "من هي إكرام؟",
+      "Qui est Ikram ?"
+    ],
+    "answer": "Ikram is a passionate software developer from Algeria, specializing in artificial intelligence, mobile development, and web applications. She enjoys solving real-world problems with creative technology solutions and is always eager to learn new skills.",
+    "media": [
+      { "type": "image", "url": "photos/profile_pic.png" }
+    ]
+  },
+  {
+    "id": "2",
+    "category": "education",
+    "questions": [
+      "Where did Ikram study?",
+      "Ikram's education",
+      "What is Ikram's degree?",
+      "Tell me about Ikram's academic background",
+      "What schools did Ikram attend?",
+      "Which university did Ikram go to?",
+      "What did Ikram study?",
+      "من أين درست إكرام؟",
+      "Où Ikram a-t-elle étudié ?"
+    ],
+    "answer": "Ikram studied Computer Science at ESI SBA and later continued at ESI Algiers, where she specialized in software engineering and artificial intelligence.",
+    "media": [
+      { "type": "pdf", "url": "documents/academic_transcript.pdf" }
+    ]
+  },
+  {
+    "id": "3",
+    "category": "experience",
+    "questions": [
+      "Where has Ikram worked?",
+      "Ikram's professional experience",
+      "Jobs Ikram has done",
+      "What work experience does Ikram have?",
+      "Has Ikram done any internships?",
+      "Tell me about Ikram’s job history",
+      "What companies has Ikram worked at?",
+      "Ikram's past projects?",
+      "Expérience professionnelle d’Ikram ?"
+    ],
+    "answer": "Ikram has worked as a React developer, building scalable web applications using Node.js, MongoDB, and React. She also gained hands-on experience through internships and freelance projects, where she collaborated on both frontend and backend development.",
+    "media": []
+  },
+  {
+    "id": "4",
+    "category": "projects",
+    "questions": [
+      "What are Ikram's projects?",
+      "Show me Ikram's portfolio",
+      "GitHub of Ikram",
+      "Has Ikram built any apps?",
+      "What software did Ikram develop?",
+      "Can you list Ikram’s projects?",
+      "What apps has Ikram created?",
+      "Quels projets Ikram a-t-elle réalisés ?"
+    ],
+    "answer": "Ikram has built several projects including:\n1. **ServiDz** mobile app,\n2. Backend developer for **Smart Restaurant App**, \n3. Backend developer in **GuideMe** mobile app,\n4. **Courses Recommendation System** powered by AI.\nYou can explore more on her GitHub.",
+    "media": [
+      { "type": "image", "url": "screenshots/project1.png" },
+      { "type": "image", "url": "screenshots/project2.png" },
+      { "type": "link", "url": "https://github.com/ikram713" }
+    ]
+  },
+  {
+    "id": "5",
+    "category": "skills",
+    "questions": [
+      "What are Ikram's skills?",
+      "Which programming languages does Ikram know?",
+      "What can Ikram do?",
+      "What technologies does Ikram use?",
+      "What frameworks is Ikram familiar with?",
+      "What is Ikram good at?",
+      "List Ikram's technical skills",
+      "Quels langages maîtrise Ikram ?",
+      "ما هي مهارات إكرام؟"
+    ],
+    "answer": "Ikram is skilled in JavaScript, Node.js, Python, MongoDB, and React. She also has experience with TailwindCSS, Express.js, TensorFlow, and building AI models using PyTorch. Her strengths include problem-solving, full-stack development, and applying AI to real-world applications.",
+    "media": []
+  },
+  {
+    "id": "6",
+    "category": "hobbies",
+    "questions": [
+      "What are Ikram's hobbies?",
+      "What does Ikram like to do for fun?",
+      "Ikram's free time activities",
+      "How does Ikram spend weekends?",
+      "Does Ikram like sports?",
+      "What does Ikram do outside of coding?",
+      "What are Ikram’s interests?",
+      "Loisirs d’Ikram ?",
+      "هوايات إكرام؟"
+    ],
+    "answer": "In her free time, Ikram enjoys working on side coding projects, exploring graphic design, and reading about startups. She is also passionate about learning the latest in AI research. Occasionally, she enjoys outdoor activities to balance tech with relaxation.",
+    "media": [
+      { "type": "image", "url": "photos/hobby_photo.png" }
+    ]
+  },
+  {
+    "id": "7",
+    "category": "documents",
+    "questions": [
+      "I need Ikram's CV",
+      "Can you share Ikram's resume?",
+      "Show me Ikram's curriculum vitae",
+      "Does Ikram have a portfolio PDF?",
+      "Can I download Ikram's resume?",
+      "Send me Ikram’s CV file",
+      "Where can I see Ikram’s documents?",
+      "Puis-je voir le CV d’Ikram ?"
+    ],
+    "answer": "Here is Ikram's CV and portfolio document for download:",
+    "media": [
+      { "type": "pdf", "url": "documents/ikram_cv.pdf" },
+      { "type": "pdf", "url": "documents/ikram_portfolio.pdf" }
+    ]
+  },
+  {
+    "id": "8",
+    "category": "social",
+    "questions": [
+      "What are Ikram's social links?",
+      "Share Ikram's LinkedIn",
+      "GitHub of Ikram",
+      "How can I contact Ikram?",
+      "Where can I find Ikram online?",
+      "Give me Ikram’s social media",
+      "How do I follow Ikram?",
+      "Quels sont les réseaux sociaux d’Ikram ?"
+    ],
+    "answer": "You can connect with Ikram on her social media platforms:",
+    "media": [
+      { "type": "link", "platform": "LinkedIn", "url": "https://linkedin.com/in/ikram" },
+      { "type": "link", "platform": "GitHub", "url": "https://github.com/ikram713" },
+      { "type": "link", "platform": "Instagram", "url": "https://instagram.com/ikraam_mess" },
+      { "type": "link", "platform": "Twitter", "url": "https://twitter.com/ikram_ai" }
+    ]
+  },
+  {
+    "id": "9",
+    "category": "personality",
+    "questions": [
+      "What kind of person is Ikram?",
+      "How would you describe Ikram?",
+      "Tell me about Ikram's personality",
+      "What is Ikram like?",
+      "Describe Ikram in a few words",
+      "What are Ikram's strengths?",
+      "How is Ikram at work?",
+      "Personnalité d’Ikram ?"
+    ],
+    "answer": "Ikram is curious, creative, and problem-solving oriented. She enjoys working in teams but is also highly independent when tackling complex challenges. Her friends describe her as hardworking, innovative, and always ready to learn.",
+    "media": []
+  },
+  {
+    "id": "10",
+    "category": "ikram_birthday",
+    "questions": [
+      "When is Ikram's birthday?",
+      "What is Ikram's date of birth?",
+      "Tell me Ikram's birthday",
+      "Quelle est la date de naissance d’Ikram ?",
+      "متى عيد ميلاد إكرام؟"
+    ],
+    "answer": "Ikram's birthday is on 📅 08/10/2005.",
+    "media": []
+  },
+  {
+    "id": "11",
+    "category": "smalltalk",
+    "questions": [
+      "Hello",
+      "Hi",
+      "Hey there",
+      "How are you?",
+      "Good morning",
+      "Good evening",
+      "Bye",
+      "See you later",
+      "Thanks",
+      "Thank you",
+      "مرحبا",
+      "Bonjour"
+    ],
+    "answer": "👋 Hi! I’m IkramBot. How can I help you today?",
+    "media": []
+  }
+]
